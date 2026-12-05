@@ -155,6 +155,11 @@
       "slug": null,
       "url": "https://fidoalliance.org/feed/"
     },
+    "1ee1a11dcb05123ee66108cba49b12a1d5aa6087": {
+      "guid": "https://fidoalliance.org/?p=92204",
+      "slug": "2026-12-05-1ee1a11dcb",
+      "url": "https://fidoalliance.org/feed/"
+    },
     "226aa98c6174d5d26deb7603c6d01c8d0a94c12c": {
       "bootstrap_skipped": true,
       "guid": "https://developer.chrome.com/blog/connection-allowlists-origin-trial?hl=en",
@@ -891,6 +896,11 @@
       "slug": "2026-08-23-b66c15e97f",
       "url": "https://fidoalliance.org/feed/"
     },
+    "b6d264a69b4202b4147bab3e092721edb56cb2aa": {
+      "guid": "https://fidoalliance.org/?p=92189",
+      "slug": "2026-12-04-b6d264a69b",
+      "url": "https://fidoalliance.org/feed/"
+    },
     "b7686ceff9647ce620cd736dc51d366f89dfa9a5": {
       "guid": "https://developer.chrome.com/blog/new-in-webgpu-149-150?hl=en",
       "slug": "2026-06-17-b7686ceff9",
@@ -1249,6 +1259,6 @@
       "url": "https://fidoalliance.org/feed/"
     }
   },
-  "updated_at": "2026-12-03T19:22:22Z",
+  "updated_at": "2026-12-05T00:44:26Z",
   "version": 1
 }

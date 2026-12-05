@@ -106,6 +106,11 @@
       "slug": "2026-09-10-03a71ce355",
       "url": "https://www.moguravr.com/feed/"
     },
+    "03fe69efd47f1e2d021423217073ed201453b0c5": {
+      "guid": "https://www.moguravr.com/?p=382602",
+      "slug": "2026-12-04-03fe69efd4",
+      "url": "https://www.moguravr.com/feed/"
+    },
     "03ff7c3203f7ff96e9c89f9d46d3459676d6abbf": {
       "guid": "https://www.moguravr.com/?p=338043",
       "slug": "2026-08-12-03ff7c3203",
@@ -1335,6 +1340,11 @@
       "slug": "2026-06-16-26f2abeb33",
       "url": "https://panora.tokyo/feed/"
     },
+    "270f2b3db26b34f11f4360c0a03c639b9cb052d5": {
+      "guid": "https://panora.tokyo/?p=165898",
+      "slug": "2026-12-04-270f2b3db2",
+      "url": "https://panora.tokyo/feed/"
+    },
     "271e10ea9f20bbc7ca343de997e33f20f66eae17": {
       "guid": "https://panora.tokyo/?p=145969",
       "slug": "2026-06-16-271e10ea9f",
@@ -1925,9 +1935,19 @@
       "slug": "2026-09-28-35afe36bee",
       "url": "https://www.moguravr.com/feed/"
     },
+    "35c0f36b99fc42221ac21c15fd9d2cb87fae6b69": {
+      "guid": "https://www.moguravr.com/?p=382614",
+      "slug": "2026-12-04-35c0f36b99",
+      "url": "https://www.moguravr.com/feed/"
+    },
     "35f81565941ec645a4190f446f09d48bce37ff38": {
       "guid": "https://panora.tokyo/?p=160641",
       "slug": "2026-10-21-35f8156594",
+      "url": "https://panora.tokyo/feed/"
+    },
+    "35f8da309a3ba0db27886cc56773c027ab9ede5f": {
+      "guid": "https://panora.tokyo/?p=165888",
+      "slug": "2026-12-04-35f8da309a",
       "url": "https://panora.tokyo/feed/"
     },
     "367c0cfecb7e9e2936f1dd95a7dea75b002ac957": {
@@ -4029,6 +4049,11 @@
       "slug": "2026-10-20-6ec37e4c67",
       "url": "https://hololivepro.com/news/feed/"
     },
+    "6ef455a0fdbb9c87de9a734b0fda70c802b0d078": {
+      "guid": "https://www.moguravr.com/?p=382596",
+      "slug": "2026-12-04-6ef455a0fd",
+      "url": "https://www.moguravr.com/feed/"
+    },
     "6f18c76dde723807dcabfac86460222ad6559f2f": {
       "guid": "https://www.moguravr.com/?p=312353",
       "slug": "2026-05-11-6f18c76dde",
@@ -5274,6 +5299,11 @@
       "slug": "2026-06-23-91d63d5fb7",
       "url": "https://www.moguravr.com/feed/"
     },
+    "91e9732735789775e15002bea061ac9e6f37459f": {
+      "guid": "https://www.moguravr.com/?p=382607",
+      "slug": "2026-12-04-91e9732735",
+      "url": "https://www.moguravr.com/feed/"
+    },
     "92090543169ab8729e17388108c8070e829710c6": {
       "guid": "https://panora.tokyo/?p=152333",
       "slug": "2026-08-10-9209054316",
@@ -6062,6 +6092,11 @@
     "a9e193accbc82c49d95bb7883a46836769622de6": {
       "guid": "https://panora.tokyo/?p=154488",
       "slug": "2026-08-28-a9e193accb",
+      "url": "https://panora.tokyo/feed/"
+    },
+    "a9e8699eb048a64a6955cb4917ae22d355a7ae0d": {
+      "guid": "https://panora.tokyo/?p=165893",
+      "slug": "2026-12-04-a9e8699eb0",
       "url": "https://panora.tokyo/feed/"
     },
     "aa18e956a46118b25a335280e13eb9fb2efc2b37": {
@@ -8759,6 +8794,11 @@
       "slug": "2026-08-07-e9eba91668",
       "url": "https://panora.tokyo/feed/"
     },
+    "ea01c9666c84592dd61d8c98afdde4fd65447bf8": {
+      "guid": "https://panora.tokyo/?p=165535",
+      "slug": "2026-12-04-ea01c9666c",
+      "url": "https://panora.tokyo/feed/"
+    },
     "ea1eae967330c360795df8145ce3977285450a50": {
       "guid": "https://www.moguravr.com/?p=317348",
       "slug": "2026-07-02-ea1eae9673",
@@ -9084,6 +9124,11 @@
       "slug": "2026-08-15-f1b83a1a39",
       "url": "https://panora.tokyo/feed/"
     },
+    "f1d4d81c95fed538b64b983ec5b9ac01c06eda2f": {
+      "guid": "http://hololivepro.com/?guid=29e9e86b26e6ffc8f7311e94a3c1fe8d",
+      "slug": "2026-12-04-f1d4d81c95",
+      "url": "https://hololivepro.com/news/feed/"
+    },
     "f22e16d18a3756bda538f81a3d776d3cddfde5bd": {
       "guid": "https://panora.tokyo/?p=142598",
       "slug": "2026-05-17-f22e16d18a",
@@ -9260,6 +9305,11 @@
       "slug": "2026-11-24-f6dae4ea9f",
       "url": "https://panora.tokyo/feed/"
     },
+    "f6f6d336038b881533e01bd05c7d5ae43551363a": {
+      "guid": "https://panora.tokyo/?p=165610",
+      "slug": "2026-12-04-f6f6d33603",
+      "url": "https://panora.tokyo/feed/"
+    },
     "f706fb9ccbce8150d83ce0068d0299973860999b": {
       "guid": "https://panora.tokyo/?p=159683",
       "slug": "2026-10-10-f706fb9ccb",
@@ -9354,6 +9404,11 @@
       "guid": "https://panora.tokyo/?p=157229",
       "slug": "2026-09-30-f8fa676e9b",
       "url": "https://panora.tokyo/feed/"
+    },
+    "f917a2c88698ba41cb4a65470b8d5e131a4a27a9": {
+      "guid": "https://www.moguravr.com/?p=382635",
+      "slug": "2026-12-04-f917a2c886",
+      "url": "https://www.moguravr.com/feed/"
     },
     "f91c1e124b23462ed637ae09c8e39522f515ea25": {
       "guid": "https://www.moguravr.com/?p=323212",
@@ -9573,6 +9628,6 @@
       "url": "https://panora.tokyo/feed/"
     }
   },
-  "updated_at": "2026-12-03T19:22:26Z",
+  "updated_at": "2026-12-05T00:44:29Z",
   "version": 1
 }
