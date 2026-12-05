@@ -458,6 +458,11 @@
       "slug": "2026-11-06-15e3e94a27",
       "url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/"
     },
+    "1731f646beeea21c564a7bc05b3e864339c4b8e2": {
+      "guid": "2c0214a01e30500a9187fa68c99129e4f979ae09",
+      "slug": "2026-12-02-1731f646be",
+      "url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/"
+    },
     "177321e0e7c0328dd4d9138d345c6872338ed66c": {
       "guid": "91e06f88e846458b913e2bf6b08b15499ee4b088",
       "slug": "2026-09-04-177321e0e7",
@@ -1543,6 +1548,11 @@
       "slug": "2026-11-19-436aaf2998",
       "url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/"
     },
+    "4387c577c1016ff424c23092443bce2f64934263": {
+      "guid": "02fbfdb52106de552ec55e126a227ff076503bd8",
+      "slug": "2026-12-02-4387c577c1",
+      "url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/"
+    },
     "43eeb1576384b0ab836d68526efc540e4a37c5b8": {
       "guid": "3058da9264ccfc1996482b9e5943a21115172fdb",
       "slug": "2026-11-18-43eeb15763",
@@ -1672,6 +1682,11 @@
     "48f6eff3104d49350903411262e3ec7c9d825d38": {
       "guid": "1f20af5592a542174303f8a67dd0903b274b7b6f",
       "slug": "2026-05-16-48f6eff310",
+      "url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/"
+    },
+    "48faae9edbbbb9267b004c572a7811757a12c482": {
+      "guid": "97a1e5577fde870baff54e71912d88a1883a4d28",
+      "slug": "2026-12-02-48faae9edb",
       "url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/"
     },
     "4917884fb819b8d7dd0bebbc76b1d033982ce911": {
@@ -1840,6 +1855,11 @@
     "5132fe8346d69fa96d84a015f132bf4d0079a436": {
       "guid": "e67227fcc955df9493d3b5d59a544ba788c39e55",
       "slug": "2026-09-26-5132fe8346",
+      "url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/"
+    },
+    "516305f452b0cad2b80abc9838a82aaf25b8a1df": {
+      "guid": "2d5ed4bb7e11fb9339bd46643a85d0590725a14b",
+      "slug": "2026-12-05-516305f452",
       "url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/"
     },
     "51b00ed7166e5f563b272e1f807cf55410f228ec": {
@@ -2185,6 +2205,11 @@
     "627eaa4d49ec242ef2871f6b185a8f5686389ecc": {
       "guid": "05f6bfcab8494e9184872f640cc09804ee093191",
       "slug": "2026-10-08-627eaa4d49",
+      "url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/"
+    },
+    "629bae9de6d45158247a62b437693514f327bf2b": {
+      "guid": "9953e1203be0531ee0af2ae61a15f4e8d0245df5",
+      "slug": "2026-12-02-629bae9de6",
       "url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/"
     },
     "62ff6d7520a981562ae50ac69b75b4f3f5ee8fee": {
@@ -5743,6 +5768,6 @@
       "url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/"
     }
   },
-  "updated_at": "2026-12-05T00:44:24Z",
+  "updated_at": "2026-12-05T23:54:09Z",
   "version": 1
 }
