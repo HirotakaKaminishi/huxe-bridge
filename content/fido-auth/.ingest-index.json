@@ -341,6 +341,11 @@
       "slug": "2026-10-30-48715eb62b",
       "url": "https://fidoalliance.org/feed/"
     },
+    "4dcc9127d241b6aee5ffa6d1fa80d0979763666f": {
+      "guid": "https://fidoalliance.org/?p=92244",
+      "slug": "2026-12-12-4dcc9127d2",
+      "url": "https://fidoalliance.org/feed/"
+    },
     "4e53c786727e937368d96445f232e342c2c79761": {
       "guid": "https://fidoalliance.org/?p=91289",
       "slug": "2026-09-19-4e53c78672",
@@ -1279,6 +1284,6 @@
       "url": "https://fidoalliance.org/feed/"
     }
   },
-  "updated_at": "2026-12-11T08:59:04Z",
+  "updated_at": "2026-12-12T09:14:37Z",
   "version": 1
 }
