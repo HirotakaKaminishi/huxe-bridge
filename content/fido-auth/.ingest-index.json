@@ -51,6 +51,11 @@
       "slug": null,
       "url": "https://fidoalliance.org/feed/"
     },
+    "0be7212f856504576b043cd24e29b52e3bc3a201": {
+      "guid": "https://fidoalliance.org/?p=92248",
+      "slug": "2026-12-15-0be7212f85",
+      "url": "https://fidoalliance.org/feed/"
+    },
     "0dafcd903bf3a0491931138c137cc55f0fa210bc": {
       "guid": "https://fidoalliance.org/?p=89888",
       "slug": "2026-06-23-0dafcd903b",
@@ -283,6 +288,11 @@
       "slug": "2026-10-30-3ff292c406",
       "url": "https://fidoalliance.org/feed/"
     },
+    "40678388b43d6edb226b3daaaa45a30f882d07e1": {
+      "guid": "https://developer.chrome.com/blog/css-wrapped-2026?hl=en",
+      "slug": "2026-12-08-40678388b4",
+      "url": "https://developer.chrome.com/blog/feed.xml"
+    },
     "40f1026664d819836330466387d04f97d6110aa9": {
       "bootstrap_skipped": true,
       "guid": "https://fidoalliance.org/?p=88279",
@@ -345,6 +355,11 @@
       "guid": "https://fidoalliance.org/?p=92244",
       "slug": "2026-12-12-4dcc9127d2",
       "url": "https://fidoalliance.org/feed/"
+    },
+    "4de37c8557bfe4ad6f886e592133c9db31c4163d": {
+      "guid": "https://developer.chrome.com/blog/ai-shopify-webmcp-origin-trial?hl=en",
+      "slug": "2026-12-02-4de37c8557",
+      "url": "https://developer.chrome.com/blog/feed.xml"
     },
     "4e53c786727e937368d96445f232e342c2c79761": {
       "guid": "https://fidoalliance.org/?p=91289",
@@ -517,6 +532,11 @@
       "guid": "https://fidoalliance.org/?p=91442",
       "slug": "2026-10-06-690bfa0cf5",
       "url": "https://fidoalliance.org/feed/"
+    },
+    "69375c4732ea6bc3f9e0866ca0f6d5ccf842412c": {
+      "guid": "https://developer.chrome.com/blog/chrome-devtools-agentic-era-2026?hl=en",
+      "slug": "2026-12-11-69375c4732",
+      "url": "https://developer.chrome.com/blog/feed.xml"
     },
     "6a5915d41a59abc3816ae5328763f7121a997cae": {
       "guid": "https://fidoalliance.org/?p=89985",
@@ -737,6 +757,11 @@
       "slug": null,
       "url": "https://fidoalliance.org/feed/"
     },
+    "8d433267c6e47b6c4e509b9439f96a3f3afa6f4b": {
+      "guid": "https://developer.chrome.com/blog/devtools-agents-context-comments?hl=en",
+      "slug": "2026-12-08-8d433267c6",
+      "url": "https://developer.chrome.com/blog/feed.xml"
+    },
     "8ff17e47775c507641dd1ee4d259b383d605757f": {
       "guid": "https://developer.chrome.com/blog/new-in-devtools-148?hl=en",
       "slug": "2026-05-05-8ff17e4777",
@@ -855,6 +880,11 @@
       "guid": "https://fidoalliance.org/?p=91358",
       "slug": "2026-09-28-a56bb202ad",
       "url": "https://fidoalliance.org/feed/"
+    },
+    "a6edf7707d5cc8b560b8fab926b28261f1222332": {
+      "guid": "https://developer.chrome.com/blog/d3d12-video-encoding?hl=en",
+      "slug": "2026-12-11-a6edf7707d",
+      "url": "https://developer.chrome.com/blog/feed.xml"
     },
     "a70b8ef2c88fcd1597a18b8e0952748b6aed1d1a": {
       "bootstrap_skipped": true,
@@ -1284,6 +1314,6 @@
       "url": "https://fidoalliance.org/feed/"
     }
   },
-  "updated_at": "2026-12-14T07:28:10Z",
+  "updated_at": "2026-12-15T13:45:08Z",
   "version": 1
 }
