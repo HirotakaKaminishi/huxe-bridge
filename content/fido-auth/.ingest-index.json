@@ -16,6 +16,11 @@
       "slug": "2026-10-15-0480e80089",
       "url": "https://fidoalliance.org/feed/"
     },
+    "06ce6222ddcd143a515067f45bf1a733098a5919": {
+      "guid": "https://developer.chrome.com/blog/skills-in-gemini-in-chrome?hl=en",
+      "slug": "2026-11-17-06ce6222dd",
+      "url": "https://developer.chrome.com/blog/feed.xml"
+    },
     "06e07c4bdec7055c6d7a888ea1e60f8651cfc4e8": {
       "bootstrap_skipped": true,
       "guid": "https://fidoalliance.org/?p=87728",
@@ -260,6 +265,11 @@
       "guid": "https://fidoalliance.org/?p=89923",
       "slug": "2026-06-26-3927d3ec20",
       "url": "https://fidoalliance.org/feed/"
+    },
+    "39dad546a4c05008f4a77808dfff9cc341e750ed": {
+      "guid": "https://developer.chrome.com/blog/modern-web-guidance-recap?hl=en",
+      "slug": "2026-11-13-39dad546a4",
+      "url": "https://developer.chrome.com/blog/feed.xml"
     },
     "3a65a498476fd1ebac05f499e171156421f06f6c": {
       "guid": "https://developer.chrome.com/blog/install-element-ot?hl=en",
@@ -816,6 +826,11 @@
       "slug": "2026-06-15-9b3f3e721e",
       "url": "https://fidoalliance.org/feed/"
     },
+    "9d3d5d9c736140c1e854e7c7d30f7c2896e307ce": {
+      "guid": "https://developer.chrome.com/blog/cross-browser-by-default?hl=en",
+      "slug": "2026-11-12-9d3d5d9c73",
+      "url": "https://developer.chrome.com/blog/feed.xml"
+    },
     "9e9b3eee0aecce336e64903da29568943c8d54d8": {
       "bootstrap_skipped": true,
       "guid": "https://fidoalliance.org/?p=89361",
@@ -1174,6 +1189,11 @@
       "slug": "2026-09-23-e2b5e37ac2",
       "url": "https://developer.chrome.com/blog/feed.xml"
     },
+    "e2d6e12231cc34cd4e94d3acf7153210946c230c": {
+      "guid": "https://developer.chrome.com/blog/mwg-technical-deep-dive?hl=en",
+      "slug": "2026-11-12-e2d6e12231",
+      "url": "https://developer.chrome.com/blog/feed.xml"
+    },
     "e31829e2fd13f5c6f8ffca350c175a3ef9aa5231": {
       "bootstrap_skipped": true,
       "guid": "https://fidoalliance.org/?p=88623",
@@ -1218,6 +1238,11 @@
       "guid": "https://fidoalliance.org/?p=87876",
       "slug": null,
       "url": "https://fidoalliance.org/feed/"
+    },
+    "e99cf0c5a90bc5a52df38cf3bd531cdca72f6ce2": {
+      "guid": "https://developer.chrome.com/blog/new-in-devtools-december-2026?hl=en",
+      "slug": "2026-11-13-e99cf0c5a9",
+      "url": "https://developer.chrome.com/blog/feed.xml"
     },
     "ea34f1c200591afc073a42c59c22fcd1e91bf0ca": {
       "guid": "https://developer.chrome.com/blog/html-in-canvas-ot-changes?hl=en",
@@ -1314,6 +1339,6 @@
       "url": "https://fidoalliance.org/feed/"
     }
   },
-  "updated_at": "2026-12-15T13:45:08Z",
+  "updated_at": "2026-12-16T08:23:55Z",
   "version": 1
 }
