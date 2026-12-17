@@ -148,6 +148,11 @@
       "slug": null,
       "url": "https://fidoalliance.org/feed/"
     },
+    "1b58d9579b75a1da2583b751209141980c524582": {
+      "guid": "https://developer.chrome.com/blog/new-in-webgpu-157-160?hl=en",
+      "slug": "2026-12-15-1b58d9579b",
+      "url": "https://developer.chrome.com/blog/feed.xml"
+    },
     "1b63d5ce7241947f273fd5f7eb183cb72fceb686": {
       "guid": "https://fidoalliance.org/?p=89693",
       "slug": "2026-05-27-1b63d5ce72",
@@ -461,6 +466,11 @@
       "guid": "https://fidoalliance.org/?p=90568",
       "slug": "2026-08-11-56352b3e21",
       "url": "https://fidoalliance.org/feed/"
+    },
+    "576fca4947942e4e98ef4eaabc4ebaeef1ca1b6d": {
+      "guid": "https://developer.chrome.com/blog/cws-updates-dec-2026?hl=en",
+      "slug": "2026-12-16-576fca4947",
+      "url": "https://developer.chrome.com/blog/feed.xml"
     },
     "58c7d32a23ed62a05090206c6e222d998bb0c23f": {
       "bootstrap_skipped": true,
@@ -1228,6 +1238,11 @@
       "slug": "2026-09-30-e67441db30",
       "url": "https://developer.chrome.com/blog/feed.xml"
     },
+    "e741d9c72e28e0cd57025b189462d5b266ed643d": {
+      "guid": "https://developer.chrome.com/blog/debug-extensions-puppeteer-devtools-agents?hl=en",
+      "slug": "2026-12-15-e741d9c72e",
+      "url": "https://developer.chrome.com/blog/feed.xml"
+    },
     "e81ac21bb346b8d279d48e6d04d51173739bea55": {
       "guid": "https://fidoalliance.org/?p=90653",
       "slug": "2026-08-18-e81ac21bb3",
@@ -1339,6 +1354,6 @@
       "url": "https://fidoalliance.org/feed/"
     }
   },
-  "updated_at": "2026-12-16T23:50:54Z",
+  "updated_at": "2026-12-17T21:52:55Z",
   "version": 1
 }
