@@ -569,6 +569,11 @@
       "slug": null,
       "url": "https://developer.chrome.com/blog/feed.xml"
     },
+    "6b89434342128112970e08cd776965ee447a868e": {
+      "guid": "https://developer.chrome.com/blog/view-transitions-mock?hl=en",
+      "slug": "2026-12-17-6b89434342",
+      "url": "https://developer.chrome.com/blog/feed.xml"
+    },
     "6c6511f54a7bf54672c0ca813c736b2f0591b00b": {
       "guid": "https://fidoalliance.org/?p=89373",
       "slug": "2026-05-08-6c6511f54a",
@@ -1354,6 +1359,6 @@
       "url": "https://fidoalliance.org/feed/"
     }
   },
-  "updated_at": "2026-12-20T21:14:53Z",
+  "updated_at": "2026-12-22T00:11:17Z",
   "version": 1
 }
