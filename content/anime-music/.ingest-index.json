@@ -2218,6 +2218,11 @@
       "slug": "2026-07-11-2179eff5d1",
       "url": "https://lisani.jp/feed/"
     },
+    "217b687e5df7487b7e157f5d4b9a60b5f2b23d8b": {
+      "guid": "351504",
+      "slug": "2026-12-25-217b687e5d",
+      "url": "http://spice-api.eplus.jp/rss/articles/4/latest.xml?encoded=1"
+    },
     "2181013ef03cbefd6407d145b30625f3c5aac02f": {
       "guid": "https://www.lisani.jp/?p=323540",
       "slug": "2026-12-04-2181013ef0",
@@ -3791,6 +3796,11 @@
       "guid": "https://animeanime.jp/article/2026/10/11/103710.html",
       "slug": "2026-10-11-3827717982",
       "url": "https://animeanime.jp/rss/index.rdf"
+    },
+    "38501c48afd7b62dae6a196ed0f8878a6207841e": {
+      "guid": "351506",
+      "slug": "2026-12-25-38501c48af",
+      "url": "http://spice-api.eplus.jp/rss/articles/4/latest.xml?encoded=1"
     },
     "385e242b84c48426c84953a2ebcc48b4049f2274": {
       "guid": "https://www.lisani.jp/?p=318413",
@@ -6356,6 +6366,11 @@
       "slug": "2026-07-22-642696ba21",
       "url": "https://lisani.jp/feed/"
     },
+    "642b9fdd809a7dfe65ba0991469a7dd797a29e7b": {
+      "guid": "https://www.lisani.jp/?p=325096",
+      "slug": "2026-12-25-642b9fdd80",
+      "url": "https://lisani.jp/feed/"
+    },
     "644b59a60f36731d6e724eac09a27fb272e83486": {
       "guid": "349239",
       "slug": "2026-09-26-644b59a60f",
@@ -7981,6 +7996,11 @@
       "slug": "2026-12-12-7ee3e24d6e",
       "url": "https://animeanime.jp/rss/index.rdf"
     },
+    "7efb8d1bc3fbecb438a07bff81917e699870f3db": {
+      "guid": "351495",
+      "slug": "2026-12-25-7efb8d1bc3",
+      "url": "http://spice-api.eplus.jp/rss/articles/4/latest.xml?encoded=1"
+    },
     "7efed92e4241d8030bb4321b011c662b4400e2f8": {
       "bootstrap_skipped": true,
       "guid": "345822",
@@ -8307,6 +8327,11 @@
       "guid": "https://www.lisani.jp/?p=311691",
       "slug": "2026-06-23-85210db4a7",
       "url": "https://lisani.jp/feed/"
+    },
+    "856e889f9f8777e5f6c10bec8607b305d4c4fcf0": {
+      "guid": "351509",
+      "slug": "2026-12-26-856e889f9f",
+      "url": "http://spice-api.eplus.jp/rss/articles/4/latest.xml?encoded=1"
     },
     "85ae7c669ea09d77ca7bbe31cbc798009d74923e": {
       "guid": "https://www.lisani.jp/?p=315572",
@@ -8784,6 +8809,11 @@
       "guid": "https://www.lisani.jp/?p=317605",
       "slug": "2026-09-08-8dc4a51a67",
       "url": "https://lisani.jp/feed/"
+    },
+    "8dc79b5dcca58d9138dc9f833d90dd12bac9f64c": {
+      "guid": "http://animeanime.jp/article/2026/12/26/105977.html",
+      "slug": "2026-12-26-8dc79b5dcc",
+      "url": "https://animeanime.jp/rss/index.rdf"
     },
     "8e092b899ab846123dcf9d5a8318ffd00ca1896a": {
       "guid": "https://animeanime.jp/article/2026/12/13/105593.html",
@@ -9951,6 +9981,11 @@
       "slug": "2026-09-09-a0cde09dc6",
       "url": "http://spice-api.eplus.jp/rss/articles/4/latest.xml?encoded=1"
     },
+    "a0cfef3336d013c1a3c563c4833e649b443ede4d": {
+      "guid": "http://animeanime.jp/article/2026/12/25/105976.html",
+      "slug": "2026-12-25-a0cfef3336",
+      "url": "https://animeanime.jp/rss/index.rdf"
+    },
     "a0d4f9a6f2802c78fac52eb0f29a841ee8a7b915": {
       "guid": "https://www.lisani.jp/?p=317913",
       "slug": "2026-09-13-a0d4f9a6f2",
@@ -10167,6 +10202,11 @@
     "a4d6042894cc5e69a2d8d63f149ebcbc7b40451a": {
       "guid": "https://animeanime.jp/article/2026/07/15/101103.html",
       "slug": "2026-07-15-a4d6042894",
+      "url": "https://animeanime.jp/rss/index.rdf"
+    },
+    "a4e50d545a3d918d6e7ed43993a1e94eea724b5f": {
+      "guid": "http://animeanime.jp/article/2026/12/25/105975.html",
+      "slug": "2026-12-25-a4e50d545a",
       "url": "https://animeanime.jp/rss/index.rdf"
     },
     "a4e69cc1fbf4530ef3fe85f0dbdba73abebeae7d": {
@@ -10599,6 +10639,11 @@
       "guid": "https://www.lisani.jp/?p=312925",
       "slug": "2026-07-08-acad69c882",
       "url": "https://lisani.jp/feed/"
+    },
+    "acb256d6a580b6141ef9fa4be97109885579d673": {
+      "guid": "http://animeanime.jp/article/2026/12/25/105973.html",
+      "slug": "2026-12-25-acb256d6a5",
+      "url": "https://animeanime.jp/rss/index.rdf"
     },
     "ace0d03ab8ae990972b9869b7d60a046aa0bae6e": {
       "guid": "https://www.lisani.jp/?p=312569",
@@ -11414,6 +11459,11 @@
       "slug": "2026-05-27-b9853d1cd8",
       "url": "https://animeanime.jp/rss/index.rdf"
     },
+    "b9af8db6afd0591801ac99216511f6d132a3e0fd": {
+      "guid": "https://www.lisani.jp/?p=324986",
+      "slug": "2026-12-25-b9af8db6af",
+      "url": "https://lisani.jp/feed/"
+    },
     "ba10259aece4a3854223ad973685f7ee509a7cda": {
       "guid": "https://animeanime.jp/article/2026/07/29/101564.html",
       "slug": "2026-07-29-ba10259aec",
@@ -11648,6 +11698,11 @@
     "bd5e1c9cfc59bc743dda3c970496e3a3c56fec3c": {
       "guid": "https://www.lisani.jp/?p=312881",
       "slug": "2026-07-07-bd5e1c9cfc",
+      "url": "https://lisani.jp/feed/"
+    },
+    "bd640e4fc3ccaf358aaaa5fee020613ec971b90b": {
+      "guid": "https://www.lisani.jp/?p=325108",
+      "slug": "2026-12-25-bd640e4fc3",
       "url": "https://lisani.jp/feed/"
     },
     "bd66f6ba88d81214737866f060cf57ceba280b15": {
@@ -12696,6 +12751,11 @@
       "guid": "https://animeanime.jp/article/2026/08/02/101674.html",
       "slug": "2026-08-02-cdccc7e0b3",
       "url": "https://animeanime.jp/rss/index.rdf"
+    },
+    "cdcd2818b6a0f0062e9bfc8e10887d34fbdaf02f": {
+      "guid": "https://www.lisani.jp/?p=325103",
+      "slug": "2026-12-25-cdcd2818b6",
+      "url": "https://lisani.jp/feed/"
     },
     "cddb86e53c9e0a4e81400f9b4b4c07da482a684e": {
       "guid": "https://www.lisani.jp/?p=317716",
@@ -14632,6 +14692,11 @@
       "slug": "2026-12-10-eb1452b237",
       "url": "http://spice-api.eplus.jp/rss/articles/4/latest.xml?encoded=1"
     },
+    "eb15c75cd01824c6000d960e6bcebf6f3538df0c": {
+      "guid": "http://animeanime.jp/article/2026/12/25/105974.html",
+      "slug": "2026-12-25-eb15c75cd0",
+      "url": "https://animeanime.jp/rss/index.rdf"
+    },
     "eb388c85de27e87d2c68e35d470a030a2eccb804": {
       "guid": "350736",
       "slug": "2026-11-27-eb388c85de",
@@ -14745,6 +14810,11 @@
     "ed1a356b3a0d297641b23c07046cc1b6c0091c55": {
       "guid": "347787",
       "slug": "2026-08-13-ed1a356b3a",
+      "url": "http://spice-api.eplus.jp/rss/articles/4/latest.xml?encoded=1"
+    },
+    "ed4ae69fb4c05e2e686c4c87a24011ed3e1c5386": {
+      "guid": "351549",
+      "slug": "2026-12-25-ed4ae69fb4",
       "url": "http://spice-api.eplus.jp/rss/articles/4/latest.xml?encoded=1"
     },
     "ed5b8b77b582ad1641cae12b6e6684374157e9cb": {
@@ -15223,6 +15293,11 @@
       "guid": "https://animeanime.jp/article/2026/05/11/98818.html",
       "slug": null,
       "url": "https://animeanime.jp/rss/index.rdf"
+    },
+    "f4dba393a5229fd4c8b9fc29415b6338a4d2d60f": {
+      "guid": "https://www.lisani.jp/?p=325116",
+      "slug": "2026-12-25-f4dba393a5",
+      "url": "https://lisani.jp/feed/"
     },
     "f519d8f81f75f0aa2ef2fa3137073738e6157fa8": {
       "guid": "https://www.lisani.jp/?p=311800",
@@ -15932,6 +16007,6 @@
       "url": "https://lisani.jp/feed/"
     }
   },
-  "updated_at": "2026-12-24T22:35:25Z",
+  "updated_at": "2026-12-25T22:34:53Z",
   "version": 1
 }
